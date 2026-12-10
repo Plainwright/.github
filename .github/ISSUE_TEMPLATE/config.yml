@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/Plainwright/.github/blob/main/SECURITY.md
+    about: Please don't report security problems in public issues.
+  - name: The Plainwright Guide
+    url: https://plainwright.app/guide
+    about: How each app works, step by step.
