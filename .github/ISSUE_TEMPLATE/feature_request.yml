@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest something an app should do.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the job, not just the button you'd like.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: checkboxes
+    id: promise
+    attributes:
+      label: Plainwright's promises
+      options:
+        - label: This idea works without ads, an account, tracking or a paid version.
+          required: true
