@@ -1,3 +1,5 @@
+![Plainwright: everyday Android apps with no ads, no paywalls and no account. The 12 apps shown as paint strips.](https://raw.githubusercontent.com/Plainwright/.github/main/profile/banner.png)
+
 # Plainwright
 
 **Everyday Android apps with no ads, no paywalls and no account.** Free and open source, under GPL-3.0.
