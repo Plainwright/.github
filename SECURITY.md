@@ -13,4 +13,4 @@ Tell us which app and version, what the problem is, and how to reproduce it. We'
 
 ## Supported versions
 
-Only the latest release of each app gets security fixes. No app has been released yet.
+Only the latest release of each app gets security fixes. The apps have test releases only until Plainwright 1.0.
