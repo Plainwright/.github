@@ -6,7 +6,7 @@
 
 Twelve apps for the jobs most people pay for or put up with ads for: scanning, PDFs, notes, tasks, photos, design, focus, documents, spreadsheets, slides and video. Your files stay on your phone.
 
-> **Status: in development.** The four wave 1 apps have test releases you can install today: get them from [plainwright.app/downloads](https://plainwright.app/downloads) or each app's Releases page. They launch together as Plainwright 1.0. Work on wave 2 has started; it has nothing to install yet.
+> **Status: in development.** Eight apps have test releases you can install today: get them from [plainwright.app/downloads](https://plainwright.app/downloads) or each app's Releases page. The four of wave 1 launch together as Plainwright 1.0.
 > Join the list at [plainwright.app](https://plainwright.app/#join) to hear when 1.0 is out, or to join the Android closed test.
 
 ### Wave 1: Paper and lists (Plainwright 1.0)
@@ -22,10 +22,10 @@ Twelve apps for the jobs most people pay for or put up with ads for: scanning, P
 
 | App | What it does | Instead of | Code |
 | --- | --- | --- | --- |
-| [PhotoWright](https://plainwright.app/guide#photowright) | Photo editor | Photoshop Express, Picsart | [photowright](https://github.com/Plainwright/photowright) |
-| [LightWright](https://plainwright.app/guide#lightwright) | Photo colour and light | Adobe Lightroom mobile | [lightwright](https://github.com/Plainwright/lightwright) |
-| [DesignWright](https://plainwright.app/guide#designwright) | Posters and social graphics | Canva | [designwright](https://github.com/Plainwright/designwright) |
-| [FocusWright](https://plainwright.app/guide#focuswright) | Focus timer | Forest, Focus To-Do | [focuswright](https://github.com/Plainwright/focuswright) |
+| [PhotoWright](https://plainwright.app/photowright) | Photo editor | Photoshop Express, Picsart | [photowright](https://github.com/Plainwright/photowright) |
+| [LightWright](https://plainwright.app/lightwright) | Photo colour and light | Adobe Lightroom mobile | [lightwright](https://github.com/Plainwright/lightwright) |
+| [DesignWright](https://plainwright.app/designwright) | Posters and social graphics | Canva | [designwright](https://github.com/Plainwright/designwright) |
+| [FocusWright](https://plainwright.app/focuswright) | Focus timer | Forest, Focus To-Do | [focuswright](https://github.com/Plainwright/focuswright) |
 
 ### Wave 3: Office and video
 
